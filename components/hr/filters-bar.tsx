@@ -2,7 +2,6 @@
 
 import { useRouter, usePathname, useSearchParams } from "next/navigation"
 import { SearchIcon, XIcon } from "lucide-react"
-import { Input } from "@/components/ui/input"
 import { Button } from "@/components/ui/button"
 import { InputGroup, InputGroupInput, InputGroupAddon } from "@/components/ui/input-group"
 import {
@@ -13,8 +12,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select"
-import type { AssessmentStatus } from "@/lib/types"
-import { STATUS_LABELS } from "@/lib/derived"
+import { STATUS_LABELS, type AssessmentStatus } from "@/lib/types"
 
 export interface FilterOption {
   value: string

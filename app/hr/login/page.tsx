@@ -11,11 +11,11 @@ export default async function HrLoginPage({
     <main className="flex min-h-svh items-center justify-center bg-background px-4">
       <div className="flex w-full max-w-sm flex-col gap-8">
         <div className="flex flex-col items-center gap-2 text-center">
-          <div className="flex size-12 items-center justify-center rounded-lg bg-primary font-heading text-lg font-bold text-primary-foreground">
+          <div className="flex size-12 items-center justify-center rounded-lg bg-primary font-sans text-lg font-bold text-primary-foreground">
             G
           </div>
           <div className="flex flex-col gap-1">
-            <h1 className="font-heading text-xl font-semibold text-foreground">GBoS HR Administration</h1>
+            <h1 className="font-sans text-xl font-semibold text-foreground">GBoS HR Administration</h1>
             <p className="text-sm text-muted-foreground">Sign in to manage employee appraisals</p>
           </div>
         </div>

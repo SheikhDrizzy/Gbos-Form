@@ -31,7 +31,7 @@ export function EmployeeDialog({
   departments: Department[]
   supervisors: Supervisor[]
   employee?: Employee
-  trigger?: React.ReactNode
+  trigger?: React.ReactElement
 }) {
   const [open, setOpen] = useState(false)
   const action = employee ? updateEmployeeAction.bind(null, employee.id) : createEmployeeAction
@@ -45,15 +45,13 @@ export function EmployeeDialog({
 
   return (
     <Dialog open={open} onOpenChange={setOpen}>
-      <Button
+      <DialogTrigger
         render={
-          trigger ? (
-            <span onClick={() => setOpen(true)}>{trigger}</span>
-          ) : (
-            <button type="button" onClick={() => setOpen(true)}>
+          trigger ?? (
+            <Button>
               <PlusIcon data-icon="inline-start" />
               Add Employee
-            </button>
+            </Button>
           )
         }
       />

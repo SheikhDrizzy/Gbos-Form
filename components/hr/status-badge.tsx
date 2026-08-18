@@ -1,13 +1,9 @@
 import { Badge } from "@/components/ui/badge"
-import type { AppraisalPeriodStatus, AssessmentStatus, EntityStatus } from "@/lib/types"
-import { STATUS_LABELS } from "@/lib/derived"
-import { cn } from "@/lib/utils"
+import { STATUS_LABELS, type AppraisalPeriodStatus, type AssessmentStatus, type EntityStatus } from "@/lib/types"
 
 export function EntityStatusBadge({ status }: { status: EntityStatus }) {
   return (
-    <Badge variant={status === "active" ? "default" : "secondary"} className={cn(status === "active" && "bg-primary")}>
-      {status === "active" ? "Active" : "Inactive"}
-    </Badge>
+    <Badge variant={status === "active" ? "default" : "secondary"}>{status === "active" ? "Active" : "Inactive"}</Badge>
   )
 }
 

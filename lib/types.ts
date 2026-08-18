@@ -94,3 +94,10 @@ export interface EmployeeWithRelations extends Employee {
   department: Department | null
   supervisor: Supervisor | null
 }
+
+export const STATUS_LABELS: Record<AssessmentStatus, string> = {
+  not_started: "Not Started",
+  self_completed: "Self Assessment Completed",
+  supervisor_completed: "Supervisor Assessment Completed",
+  both_completed: "Both Completed",
+}

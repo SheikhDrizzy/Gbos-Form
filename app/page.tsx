@@ -8,10 +8,10 @@ export default function Home() {
     <main className="flex min-h-svh flex-1 items-center justify-center bg-background px-4 py-16">
       <div className="flex w-full max-w-2xl flex-col gap-8">
         <div className="flex flex-col items-center gap-3 text-center">
-          <div className="flex size-14 items-center justify-center rounded-xl bg-primary font-heading text-xl font-bold text-primary-foreground">
+          <div className="flex size-14 items-center justify-center rounded-xl bg-primary font-sans text-xl font-bold text-primary-foreground">
             G
           </div>
-          <h1 className="font-heading text-2xl font-semibold text-foreground">
+          <h1 className="font-sans text-2xl font-semibold text-foreground">
             GBoS Digital Employee Performance Appraisal System
           </h1>
           <p className="max-w-md text-sm text-muted-foreground">
@@ -46,7 +46,7 @@ export default function Home() {
               </CardDescription>
             </CardHeader>
             <CardContent>
-              <Button className="w-full" render={<Link href="/hr/login">Sign in to HR Admin</Link>} />
+              <Button className="w-full" nativeButton={false} render={<Link href="/hr/login">Sign in to HR Admin</Link>} />
             </CardContent>
           </Card>
         </div>
